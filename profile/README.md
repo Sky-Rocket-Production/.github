@@ -44,6 +44,8 @@ headers only, and the next run fills in the rows.
 
 | Project | Description | Status |
 |---------|-------------|--------|
+| [.github](https://github.com/Sky-Rocket-Production/.github) | Organisation profile and shared branding for Sky-Rocket-Production | Active |
+| [fuel](https://github.com/Sky-Rocket-Production/fuel) | LLM APIs the project can call, and the tier each one sits on | Active |
 
 ---
 
@@ -62,6 +64,8 @@ headers only, and the next run fills in the rows.
 
 | Role | Member |
 |------|--------|
+| 👨‍💻 Founder / Maintainer | [tpc-pascal](https://github.com/tpc-pascal) |
+| Member | [cuong-no-sleep](https://github.com/cuong-no-sleep) |
 
 ---
 
