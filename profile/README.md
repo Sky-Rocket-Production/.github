@@ -46,6 +46,7 @@ headers only, and the next run fills in the rows.
 |---------|-------------|--------|
 | [.github](https://github.com/Sky-Rocket-Production/.github) | Organisation profile and shared branding for Sky-Rocket-Production | Active |
 | [fuel](https://github.com/Sky-Rocket-Production/fuel) | LLM APIs the project can call, and the tier each one sits on | Active |
+| [nexus](https://github.com/Sky-Rocket-Production/nexus) | Sky-Rocket-Production organization dashboard and control plane | Active |
 
 ---
 
