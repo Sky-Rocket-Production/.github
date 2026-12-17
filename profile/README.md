@@ -50,6 +50,7 @@ headers only, and the next run fills in the rows.
 | [forge](https://github.com/Sky-Rocket-Production/forge) | Vibe-coding products for Sky-Rocket Production, one folder per product. | Active |
 | [fuel](https://github.com/Sky-Rocket-Production/fuel) | Verified free and low-cost OpenAI-compatible AI APIs | Active |
 | [vault](https://github.com/Sky-Rocket-Production/vault) | Public wallet addresses and financial ledger for Sky-Rocket Production. | Active |
+| [vault-legacy](https://github.com/Sky-Rocket-Production/vault-legacy) | Public wallet addresses and financial ledger for Sky-Rocket Production. | Archived |
 
 ---
 
