@@ -45,10 +45,8 @@ headers only, and the next run fills in the rows.
 | Project | Description | Status |
 |---------|-------------|--------|
 | [.github](https://github.com/Sky-Rocket-Production/.github) | Organization profile, shared rules and governance for Sky Rocket Production. | Active |
-| [beacon](https://github.com/Sky-Rocket-Production/beacon) | Control plane for Sky-Rocket Production: Telegram gateway, notifications, model registry, and dashboard. | Active |
-| [forge](https://github.com/Sky-Rocket-Production/forge) | Vibe-coding products for Sky-Rocket Production, one folder per product. | Active |
 | [fuel](https://github.com/Sky-Rocket-Production/fuel) | Verified free and low-cost OpenAI-compatible AI APIs | Active |
-| [vault](https://github.com/Sky-Rocket-Production/vault) | Public wallet addresses and financial ledger for Sky-Rocket Production. | Active |
+| [vault](https://github.com/Sky-Rocket-Production/vault) | Public wallet addresses, USD ledger and the daily revenue, cost and net chart for Sky-Rocket Production. | Active |
 
 ---
 
