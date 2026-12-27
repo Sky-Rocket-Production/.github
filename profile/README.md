@@ -45,6 +45,8 @@ headers only, and the next run fills in the rows.
 | Project | Description | Status |
 |---------|-------------|--------|
 | [.github](https://github.com/Sky-Rocket-Production/.github) | Organization profile, shared rules and governance for Sky Rocket Production. | Active |
+| [payment-gateway](https://github.com/Sky-Rocket-Production/payment-gateway) | Multi-chain payment gateway for SkyEngine | Active |
+| [telegram-bot](https://github.com/Sky-Rocket-Production/telegram-bot) | Telegram Bot for SkyEngine | Active |
 
 ---
 
